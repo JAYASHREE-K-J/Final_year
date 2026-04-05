@@ -1,0 +1,233 @@
+:root {
+    color-scheme: dark;
+    font-family: 'Inter', sans-serif;
+    font-size: 18px;
+    line-height: 1.75;
+}
+
+html, body {
+    min-height: 100vh;
+    margin: 0;
+    background: transparent !important;
+    color: #eef4ff !important;
+    overflow-x: hidden;
+}
+
+.stApp {
+    background:
+        radial-gradient(circle at 10% 20%, rgba(99,102,241,0.9) 0%, transparent 40%),
+        radial-gradient(circle at 90% 10%, rgba(236,72,153,0.8) 0%, transparent 40%),
+        radial-gradient(circle at 50% 90%, rgba(34,211,238,0.8) 0%, transparent 40%),
+        radial-gradient(circle at 30% 60%, rgba(168,85,247,0.7) 0%, transparent 40%),
+        linear-gradient(135deg, #020617, #0f172a);
+    color: #f8fafc;
+}
+
+body::before {
+    content: '';
+    position: fixed;
+    inset: 0;
+    background: radial-gradient(circle at 13% 18%, rgba(121, 160, 241, 0.22) 0%, transparent 30%),
+                radial-gradient(circle at 80% 12%, rgba(236, 124, 162, 0.18) 0%, transparent 30%),
+                radial-gradient(circle at 48% 70%, rgba(106, 215, 215, 0.14) 0%, transparent 26%),
+                radial-gradient(circle at 25% 54%, rgba(255, 210, 150, 0.12) 0%, transparent 20%),
+                linear-gradient(145deg, #131f3b 12%, #1a3351 40%, #2b3f67 75%);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    pointer-events: none;
+    z-index: -1;
+}
+
+.stApp, section.main, .block-container, .css-1n76uvr, .css-18e3th9 {
+    background:
+        radial-gradient(circle at 10% 20%, rgba(99,102,241,0.9) 0%, transparent 40%),
+        radial-gradient(circle at 90% 10%, rgba(236,72,153,0.8) 0%, transparent 40%),
+        radial-gradient(circle at 50% 90%, rgba(34,211,238,0.8) 0%, transparent 40%),
+        radial-gradient(circle at 30% 60%, rgba(168,85,247,0.7) 0%, transparent 40%),
+        linear-gradient(135deg, #020617, #0f172a) !important;
+    color: #f8fafc !important;
+    backdrop-filter: blur(24px) !important;
+    border: 1px solid rgba(255, 255, 255, 0.12) !important;
+    box-shadow: 0 28px 70px rgba(12, 20, 40, 0.18);
+}
+
+[data-testid='stSidebar'] {
+    background: rgba(14, 30, 62, 0.95) !important;
+    color: #eef4ff !important;
+    border-right: 1px solid rgba(255, 255, 255, 0.08);
+    font-size: 1.15rem !important;
+    line-height: 1.75 !important;
+}
+
+[data-testid='stSidebar'] * {
+    font-size: 1.15rem !important;
+    line-height: 1.75 !important;
+}
+
+.stSidebar .css-1v0mbdj, .stSidebar .css-1bdquo8, .stSidebar .css-1kyxreq {
+    color: #eef4ff !important;
+}
+
+.stButton>button, button, .stDownloadButton>button {
+    background: linear-gradient(135deg, rgba(123, 156, 232, 0.94), rgba(207, 138, 203, 0.92), rgba(255, 197, 159, 0.92)) !important;
+    color: #ffffff !important;
+    border: 1px solid rgba(255, 255, 255, 0.14) !important;
+    border-radius: 999px !important;
+    padding: 1rem 1.4rem !important;
+    box-shadow: 0 22px 55px rgba(105, 95, 150, 0.18) !important;
+    transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease;
+}
+
+.stButton>button:hover, button:hover, .stDownloadButton>button:hover {
+    transform: translateY(-1px);
+    filter: brightness(1.08);
+    box-shadow: 0 24px 55px rgba(105, 95, 150, 0.24) !important;
+}
+
+input, textarea, select, .stTextInput>div>div>input, .stSelectbox>div>div, .stMultiSelect>div, .stDateInput>div>div {
+    background: rgba(255, 255, 255, 0.08) !important;
+    color: #eef4ff !important;
+    border: 1px solid rgba(255, 255, 255, 0.18) !important;
+    border-radius: 16px !important;
+}
+
+.stSelectbox>div>div {
+    background: linear-gradient(135deg, rgba(205, 192, 255, 0.18), rgba(255, 214, 193, 0.14)) !important;
+    border: 1px solid rgba(255, 255, 255, 0.14) !important;
+}
+
+input::placeholder, textarea::placeholder {
+    color: rgba(226, 231, 255, 0.65) !important;
+}
+
+input:focus, textarea:focus, select:focus {
+    outline: 1px solid rgba(100, 125, 255, 0.55) !important;
+    box-shadow: 0 0 0 4px rgba(100, 125, 255, 0.12) !important;
+}
+
+.stSelectbox>div>div, .stTextInput>div>div, .stMultiSelect>div, .stDateInput>div>div {
+    backdrop-filter: blur(10px) !important;
+}
+
+.css-1q1n0ol, .stMarkdown, .css-1t3w7xp, .css-2trqyj, .css-1aw1b0o, .stTextInput, .stSelectbox {
+    color: #e5ecff !important;
+}
+
+.stAlert {
+    border-radius: 22px !important;
+}
+
+.stTable, .stDataFrame>div>div {
+    background: rgba(255, 255, 255, 0.05) !important;
+    border-radius: 20px !important;
+}
+
+.glass-card {
+    border-radius: 20px;
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(132, 164, 239, 0.16);
+    backdrop-filter: blur(20px);
+    box-shadow: 0 18px 45px rgba(32, 58, 99, 0.16);
+    padding: 2rem 2rem 1.5rem;  /* FIX: more top spacing */
+}
+
+.prediction-card {
+    border-radius: 20px;
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+}
+
+.hero-title {
+    font-size: clamp(3.5rem, 6vw, 5.5rem);
+    font-weight: 900;
+    line-height: 1.2;
+    text-align: center;
+    margin-bottom: 1rem;
+
+    /* fallback color */
+    color: #ffffff;
+
+    /* gradient (safe) */
+    background: linear-gradient(90deg, #7c9cff, #ff9edc, #ffd6a5);
+    
+    /* only apply clip if supported */
+    -webkit-background-clip: text;
+    background-clip: text;
+
+    /* fallback handling */
+    -webkit-text-fill-color: transparent;
+}
+
+.hero-subtitle {
+    color: #cbd4ff;
+    line-height: 1.6;
+    font-size: clamp(1rem, 1.5vw, 1.3rem);  /* reduce size */
+    text-align: center;
+}
+
+.section-intro {
+    color: #d0dbff;
+    margin-bottom: 1rem;
+    font-size: 2rem;
+}
+
+.metric-box {
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    border-radius: 20px;
+    padding: 1.5rem;
+}
+
+.report-card {
+    background: rgba(255, 255, 255, 0.08);
+    border-radius: 20px;
+    padding: 1.4rem;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    transition: transform 0.25s ease, border-color 0.25s ease;
+}
+
+.report-card:hover {
+    transform: translateY(-3px);
+    border-color: rgba(100, 116, 255, 0.28);
+}
+
+.highlight-pill {
+    display: inline-block;
+    padding: 0.45rem 0.95rem;
+    border-radius: 999px;
+    background: rgba(98, 114, 255, 0.22);
+    color: #d6e1ff;
+    font-size: 2rem;
+}
+
+h1 {
+    font-size: clamp(2.8rem, 4vw, 4.6rem);
+}
+
+h2 {
+    font-size: 2rem;
+}
+
+h3 {
+    font-size: 2rem;
+}
+
+h4 {
+    font-size: 2rem;
+}
+
+p, span, label, .css-1q1n0ol, .css-1t3w7xp, .css-2trqyj {
+    font-size: 1.15rem;
+    color: #d8e3ff !important;
+}
+
+label, .stTextInput label, .stSelectbox label, .stSlider label, .stNumberInput label, .stDateInput label, .stMultiSelect label, .stForm label {
+    font-size: 2rem !important;
+    line-height: 1.75 !important;
+    font-weight: 600 !important;
+}
+
+iframe, .element-container {
+    background: transparent !important;
+}
